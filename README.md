@@ -7,6 +7,8 @@ every unit that moved in or out — with the reason it moved.
 Built with React + Vite on the client and Node + Express on the server, with
 MongoDB persistence via Mongoose when `MONGODB_URI` is set.
 
+**Live demo:** https://stockpilot-beta-five.vercel.app
+
 > **Demo data disclosure:** the app ships with seeded sample inventory
 > (12 products, 5 invented suppliers, a short movement history) so it can be
 > explored immediately. The UI labels this as demo data. No real business,
