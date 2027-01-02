@@ -115,3 +115,6 @@ production hardening step, same pattern as ParcelPulse/Haven/NOVARA).
 
 `npm install && npm run build && npm start` → http://localhost:4400
 Accounts in README (password `Stock@1234`; change before real trading).
+
+
+Deployment (2 Jan 2027, Zain approved): live https://stockpilot-chi-peach.vercel.app, GitHub https://github.com/zainulabidin-dev/stockpilot. Images/fonts switched to remote Pexels/Google Fonts; seeded in-memory store until MONGODB_URI/JWT_SECRET set by Zain in Vercel env.

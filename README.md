@@ -6,6 +6,8 @@ Premium enterprise business management SaaS built from Zain's Ultimate Master
 Development & Product Engineering Prompt (2 Jan 2027). Full-stack MERN,
 JavaScript ES6+ only.
 
+Live: https://stockpilot-chi-peach.vercel.app (approved deploy 2 Jan 2027)
+
 ## Run locally
 
 ```bash
